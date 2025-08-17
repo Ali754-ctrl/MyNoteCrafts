@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customised Bundles | MyNoteCrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">✏️ MyNoteCrafts</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero small-hero">
+  <h1>Customised Bundles</h1>
+  <p>Everything you need, made just for you</p>
+</header>
+
+<!-- Details -->
+<section id="details" class="product-details">
+  <h2>About This Product</h2>
+  <p>
+    Our customised bundles are designed to bring together everything you need in one unique, personalised package. 
+    Whether it’s for the start of a new school year, a special event, or simply to stay organised, we create bundles 
+    that are practical, stylish, and completely tailored to your preferences.
+  </p>
+  <p>
+    Each bundle is built around your needs — you choose the items, the designs, the colours, and even the packaging. 
+    From stationery and organisational tools to accessories and themed extras, your bundle is made to fit your style and purpose.
+  </p>
+  <ul>
+    <li>✅ Personalisation at every level — items chosen and styled your way</li>
+    <li>✅ Practical combinations — only what you’ll actually use</li>
+    <li>✅ Bundled savings — quality items at a better price</li>
+    <li>✅ Perfect for schools, clubs, or personal gifts</li>
+  </ul>
+  <p>
+    Whether you’re ordering for yourself, your child, or an organisation, our customised bundles make it easy to 
+    get exactly what you want without the hassle of shopping around.  
+    Because when everything you need is in one place — and made just for you — getting started is effortless.
+  </p>
+
+  <button class="cta-btn" onclick="openForm()">Buy Now</button>
+</section>
+
+<!-- Popup Form -->
+<div id="form-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Order a Customised Bundle</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="bundle" placeholder="Bundle Theme/Design" required>
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit" class="cta-btn">Confirm Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirmation-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeConfirmation()">&times;</span>
+    <h2>✅ Order Confirmed!</h2>
+    <p>Your customised bundle has been ordered. We’ll be in touch soon.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 MyNoteCrafts | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

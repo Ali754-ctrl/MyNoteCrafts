@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customised Notebooks & Bookmarks | MyNoteCrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">✏️ MyNoteCrafts</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero small-hero">
+  <h1>Customised Notebooks & Bookmarks</h1>
+  <p>Stationery that tells your story</p>
+</header>
+
+<!-- Details -->
+<section id="details" class="product-details">
+  <h2>About This Product</h2>
+  <p>
+    We believe that the right stationery can transform the way you study, work, or create. 
+    Our customised notebooks and bookmarks are more than just supplies — they’re tools for inspiration, 
+    motivation, and personal expression. Each piece is carefully designed to combine style, durability, 
+    and functionality, making them perfect for daily use or as a thoughtful gift.
+  </p>
+  <p>
+    With endless design options, you can create stationery that reflects your personality or brand. 
+    Add your name, choose your favourite colours, include inspiring quotes, or match a theme — 
+    the possibilities are limitless.
+  </p>
+  <ul>
+    <li>✅ Completely personalised designs — no two are the same</li>
+    <li>✅ High-quality materials — built for everyday use</li>
+    <li>✅ Coordinated sets — matching notebooks and bookmarks</li>
+    <li>✅ Great for gifting — students, teachers, and creatives</li>
+  </ul>
+  <p>
+    By combining practicality with creativity, our notebooks and bookmarks turn everyday tasks into 
+    something special — because your tools should work as hard as you do and look good doing it.  
+    Learning and creating should feel personal — and your stationery should tell your story.
+  </p>
+
+  <button class="cta-btn" onclick="openForm()">Buy Now</button>
+</section>
+
+<!-- Popup Form -->
+<div id="form-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Order Customised Notebooks & Bookmarks</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="design" placeholder="Preferred Design" required>
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit" class="cta-btn">Confirm Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirmation-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeConfirmation()">&times;</span>
+    <h2>✅ Order Confirmed!</h2>
+    <p>Your customised stationery will be created and we’ll be in touch soon.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 MyNoteCrafts | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

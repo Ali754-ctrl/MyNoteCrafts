@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limited Edition | MyNoteCrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">✏️ MyNoteCrafts</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero small-hero">
+  <h1>Limited Edition</h1>
+  <p>Exclusive designs, available for a short time only</p>
+</header>
+
+<!-- Details -->
+<section id="details" class="product-details">
+  <h2>About This Product</h2>
+  <p>
+    Our Limited Edition products are created to celebrate creativity, milestones, and seasonal themes. 
+    Each design is made in small quantities, making them unique and collectible. Once they’re gone — 
+    they’re gone forever.
+  </p>
+  <p>
+    Perfect for fans of exclusive stationery, these products combine the same high-quality materials 
+    and customisation options as our regular products, with the excitement of limited availability.
+  </p>
+  <ul>
+    <li>✅ Rare designs released only once</li>
+    <li>✅ Collectible items that won’t return</li>
+    <li>✅ Perfect gifts for special occasions</li>
+    <li>✅ Premium quality with a unique twist</li>
+  </ul>
+  <p>
+    Don’t miss out on these one-of-a-kind creations. Limited Edition means limited time — 
+    so grab yours before they sell out.
+  </p>
+
+  <button class="cta-btn" onclick="openForm()">Buy Now</button>
+</section>
+
+<!-- Popup Form -->
+<div id="form-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Order Limited Edition</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="design" placeholder="Preferred Design" required>
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit" class="cta-btn">Confirm Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirmation-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeConfirmation()">&times;</span>
+    <h2>✅ Order Confirmed!</h2>
+    <p>Your Limited Edition product has been secured. We’ll be in touch soon.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 MyNoteCrafts | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

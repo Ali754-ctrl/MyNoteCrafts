@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Out-of-School Tutoring | MyNoteCrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">✏️ MyNoteCrafts</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero small-hero">
+  <h1>Out-of-School Tutoring</h1>
+  <p>Learn in a focused environment beyond the classroom</p>
+</header>
+
+<!-- Details -->
+<section id="details" class="product-details">
+  <h2>About This Service</h2>
+  <p>
+    Our out-of-school tutoring sessions give students the flexibility to learn in a fresh, focused environment away from their everyday classroom. 
+    By stepping outside the school setting, students can approach their learning with renewed energy and fewer distractions, whether they meet us 
+    in a library, community centre, or through an engaging online session.
+  </p>
+  <p>
+    We work with each learner to create a personalised plan that matches their unique needs and goals. From catching up on missed content to 
+    stretching beyond the standard curriculum, our sessions provide space for students to ask questions freely, explore topics in depth, 
+    and develop skills at their own pace.
+  </p>
+  <ul>
+    <li>✅ Flexible scheduling — evenings, weekends, and holiday sessions</li>
+    <li>✅ Broader subject coverage — from core academics to special topics</li>
+    <li>✅ Confidence building — positive mindset towards learning</li>
+    <li>✅ Independent learning skills — organisation, planning & motivation</li>
+  </ul>
+  <p>
+    Whether preparing for exams, working on homework, or pursuing a personal project, our out-of-school tutoring opens up new opportunities for success.  
+    Because learning can happen anywhere — and sometimes a change of scene is exactly what makes it click.
+  </p>
+
+  <button class="cta-btn" onclick="openForm()">Book Now</button>
+</section>
+
+<!-- Popup Form -->
+<div id="form-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Book Out-of-School Tutoring</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="subject" placeholder="Preferred Subject" required>
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit" class="cta-btn">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirmation-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeConfirmation()">&times;</span>
+    <h2>✅ Booking Confirmed!</h2>
+    <p>Thank you for booking. We’ll contact you shortly with details.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 MyNoteCrafts | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

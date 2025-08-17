@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In-School Tutoring | MyNoteCrafts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="logo">✏️ MyNoteCrafts</div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="#details">Details</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero small-hero">
+  <h1>In-School Tutoring</h1>
+  <p>Personalised learning support directly in your school</p>
+</header>
+
+<!-- Details -->
+<section id="details" class="product-details">
+  <h2>About This Service</h2>
+  <p>
+We bring personalised academic support directly into the school environment, working alongside students in a familiar setting where they feel comfortable and ready to learn. Our in-school tutoring sessions are designed to:
+Reinforce classroom learning — helping students fully understand topics covered in lessons.
+Boost confidence — offering one-to-one or small group support so every student’s voice is heard.
+Target specific needs — focusing on areas where extra help is needed, from core subjects to exam preparation.
+Encourage positive study habits — developing skills for organisation, time management, and independent learning.
+Whether it’s during lesson time, study periods, or after school hours, our in-school tutoring blends seamlessly into the daily routine, ensuring students receive the guidance they need to reach their full potential.
+                            Because learning works best when it feels natural, supported, and within reach.
+
+  </p>
+  <ul>
+    <li>✅ Available during school hours</li>
+    <li>✅ Flexible 1-on-1 or group sessions</li>
+    <li>✅ Covers core subjects (Math, English, Science, more)</li>
+    <li>✅ Progress tracking with feedback</li>
+  </ul>
+
+  <button class="cta-btn" onclick="openForm()">Book Now</button>
+</section>
+
+<!-- Popup Form -->
+<div id="form-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeForm()">&times;</span>
+    <h2>Book In-School Tutoring</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <input type="text" id="subject" placeholder="Preferred Subject" required>
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+      <button type="submit" class="cta-btn">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+<!-- Confirmation Popup -->
+<div id="confirmation-popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closeConfirmation()">&times;</span>
+    <h2>✅ Booking Confirmed!</h2>
+    <p>Thank you for booking. We’ll contact you shortly with details.</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  &copy; 2025 MyNoteCrafts | All Rights Reserved
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
